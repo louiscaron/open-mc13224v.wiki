@@ -58,4 +58,4 @@ Most of the documentation should be found in the wiki pages:
   * QuickStartupGuide : easy steps to start developing an application fir MC13224V
   * RetroEngineering : main page for retro engineering process of the ROM 2.1 and MACPHY.a functions
   * ArmSuite : how to build the ARM free compilation and debugging suite from GNU
-  * [SystemC](SystemC.md) : how to build SystemC for Cygwin
+  * [SystemC](SystemC) : how to build SystemC for Cygwin
